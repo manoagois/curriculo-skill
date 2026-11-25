@@ -45,8 +45,8 @@ Trabalhe numa pasta no scratchpad:
 4. `node gerar.js cv.json cv.docx`.
 5. PDF pelo Pages (não há LibreOffice na máquina). O Pages precisa estar aberto antes do AppleScript, senão dá erro -600:
    ```sh
-   open -gja Pages   # espere o processo Pages aparecer (pgrep -x Pages)
-   osascript -e 'tell application "Pages"
+   open -gjb com.apple.Pages   # espere o processo Pages aparecer (pgrep -x Pages)
+   osascript -e 'tell application id "com.apple.Pages"
      set d to open POSIX file "/abs/cv.docx"
      export d to POSIX file "/abs/cv.pdf" as PDF
      close d saving no
