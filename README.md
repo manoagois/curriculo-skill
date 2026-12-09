@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/capa.png" alt="curriculo: skill para Claude Code que monta o currículo em DOCX e PDF e passa por uma banca de seis leitores" width="100%"></p>
+<p align="center"><img alt="curriculo: passa na triagem, com uma banca que tenta te reprovar antes" src="assets/banner.jpg" width="100%"></p>
 
 # curriculo
 
